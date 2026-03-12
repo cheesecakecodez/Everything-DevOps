@@ -172,6 +172,51 @@ Automated provisioning of infrastructure using declarative configuration through
 
 <div style="background-color:#fff8dc;padding:20px;border-radius:8px;font-family:Georgia, 'Times New Roman', serif;">
 
+---
+
+# 🧭 Side Quests
+
+Minor experiments and utility scripts discovered during larger DevOps investigations.
+
+These smaller explorations often focus on **automation, scripting, and system utilities** that support the main infrastructure workflows.
+
+---
+
+<details>
+<summary>📁 Side Quest — Jenkins Automation</summary>
+
+### Description
+A collection of shell scripts and automation experiments used alongside Jenkins environments.
+
+### Concepts Practiced
+- shell scripting
+- task automation
+- Jenkins workflow experimentation
+
+### Repository
+🔗 https://github.com/cheesecakecodez/jenkins01
+
+</details>
+
+---
+
+<details>
+<summary>📁 Side Quest — System Manager Script</summary>
+
+### Description
+A Linux system management script (`sys_manager.sh`) designed to automate common administrative tasks. Midsem exam of DevOps.
+
+### Concepts Practiced
+- bash scripting
+- system monitoring
+- Linux utilities
+- automation workflows
+
+### Repository
+🔗 https://github.com/cheesecakecodez/devops-mid
+
+</details>
+---
 ## 🧰 Engineering Toolkit
 
 Across these investigations the following technologies appear frequently:
