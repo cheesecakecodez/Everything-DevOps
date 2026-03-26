@@ -24,7 +24,10 @@ Welcome to **The DevOps Chronicle**, a technical newspaper documenting a series 
 
 Each report explores practical integrations between tools commonly used in **DevOps engineering**, including Linux systems, CI/CD pipelines, cloud platforms, and infrastructure automation frameworks.
 
+**My latest side quest - Linux installation and recovery system - is ama-zing. It is the first one at The Top. Do check out that repo. I AM TELLING YOU. This Is A Must Read.**
+
 The reports below are organized into investigative departments [Click on arrows to see the reports].
+
 
 </div>
 
@@ -181,6 +184,78 @@ Minor experiments and utility scripts discovered during larger DevOps investigat
 These smaller explorations often focus on **automation, scripting, and system utilities** that support the main infrastructure workflows.
 
 ---
+<details>
+<summary>📁 Side Quest — Linux Installation & System Recovery</summary>
+
+### Description
+
+What started as a simple Linux installation turned into a full system-level debugging experience involving networking issues, bootloader failure, and environment configuration.
+
+---
+
+### Investigation Log
+
+* Initial Linux installation resulted in **no WiFi connectivity** due to driver limitations
+* Established temporary internet access using **USB tethering**
+* Attempted removal of Linux from dual boot → resulted in **bootloader corruption (GRUB issue)**
+* System became unbootable with persistent black screen
+
+---
+
+### Recovery Operation
+
+* Interrupted Windows boot sequence intentionally
+* Accessed recovery CLI environment
+* Identified and removed corrupted boot configuration
+* Successfully restored Windows boot functionality
+
+---
+
+### Reinstallation & Stabilization
+
+* Reinstalled Linux with active internet access via USB tethering
+* Integrated **WiFi dongle** for stable networking
+* Achieved fully functional Linux environment
+
+---
+
+### Extended Investigation — Display Systems
+
+Months later, explored video wallpaper implementation:
+
+* Attempted `xwinwrap` → failed due to X11 compatibility issues
+* Attempted `mpvpaper` → encountered dependency and compositor limitations
+* Identified constraints within GNOME (Wayland/X11 behavior)
+
+---
+
+### Final Resolution
+
+* Migrated to **KDE Plasma desktop environment**
+* Utilized native plugin system for video wallpapers
+* Achieved stable and functional animated desktop setup
+
+---
+
+### Concepts Practiced
+
+* Linux installation & recovery workflows
+* Boot process understanding (Firmware → Bootloader → OS)
+* GRUB troubleshooting
+* Network configuration & hardware compatibility
+* Display systems: X11 vs Wayland
+* Desktop environments: GNOME vs KDE
+* Dependency management & source builds
+
+---
+
+### Repository
+
+🔗 https://github.com/cheesecakecodez/linux-installation
+
+</details>
+
+---
 
 <details>
 <summary>📁 Side Quest — Jenkins Automation</summary>
@@ -216,7 +291,9 @@ A Linux system management script (`sys_manager.sh`) designed to automate common 
 🔗 https://github.com/cheesecakecodez/devops-mid
 
 </details>
+
 ---
+
 ## 🧰 Engineering Toolkit
 
 Across these investigations the following technologies appear frequently:
